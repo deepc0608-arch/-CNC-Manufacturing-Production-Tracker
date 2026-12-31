@@ -25,3 +25,6 @@ Manufacturing plants rely on daily shift logs to track output and equipment heal
 • clean_cnc_data.csv — Standardized dataset ready for database ingestion
 • cnc_queries.sql — MySQL queries for operational bottleneck analysis
 • clean_cnc_report.xlsx — Interactive Excel PivotTable & Slicer dashboard.
+## 📊 Dashboard & SQL Output Preview
+![Excel Dashboard](cnc_dashboard.png)
+![MySQL Analysis](mysql_cnc_results.png)
